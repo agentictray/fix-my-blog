@@ -1,0 +1,112 @@
+{
+ "where": "site-before",
+ "host": "",
+ "pages": {
+  "/": {
+   "url": "https://site.example/",
+   "status": 200,
+   "to": "",
+   "header": "",
+   "blocked": false,
+   "unread": "",
+   "tag": "",
+   "title": "Crumbline, the bake plan for small bakeries",
+   "about": "What to bake tomorrow, from what you sold.",
+   "words": 53,
+   "canonical": "https://crumbline.example/",
+   "lines": [
+    "crumbline tells a bakery what to bake tomorrow.",
+    "crumbline, the bake plan for small bakeries",
+    "it reads what you sold on the same day in the last four weeks.",
+    "no more guessing how many trays of croissants to pull out.",
+    "you print the plan at closing and the night baker starts from it."
+   ]
+  },
+  "/pricing": {
+   "url": "https://site.example/pricing",
+   "status": 200,
+   "to": "",
+   "header": "",
+   "blocked": false,
+   "unread": "",
+   "tag": "",
+   "title": "Pricing",
+   "about": "$49 a month for one shop.",
+   "words": 19,
+   "canonical": "https://crumbline.example/pricing",
+   "lines": [
+    "cancel any time from the settings page.",
+    "crumbline costs $49 a month for one shop."
+   ]
+  },
+  "/blog/croissant-cost": {
+   "url": "https://site.example/blog/croissant-cost",
+   "status": 200,
+   "to": "",
+   "header": "",
+   "blocked": false,
+   "unread": "",
+   "tag": "",
+   "title": "What does one croissant really cost you?",
+   "about": "From the Crumbline blog: What does one croissant really cost you?",
+   "words": 108,
+   "canonical": "https://crumbline.example/blog/croissant-cost",
+   "lines": [
+    "add flour, butter, milk, sugar, yeast and salt.",
+    "add the minutes of the person who folds.",
+    "butter was the biggest line, then the hour and a half of folding.",
+    "most bakery owners know what they charge for a croissant.",
+    "our butter prices are from january 2025.",
+    "put in your own invoice before you copy the sum.",
+    "the offcuts matter too: every sheet leaves a strip you can't sell as a croissant.",
+    "then divide by the croissants you sold, not by the ones you baked.",
+    "we weighed everything that went into 480 croissants in our test kitchen.",
+    "what does one croissant really cost you?"
+   ]
+  },
+  "/blog/reduce-bakery-waste": {
+   "url": "https://site.example/blog/reduce-bakery-waste",
+   "status": 200,
+   "to": "",
+   "header": "",
+   "blocked": false,
+   "unread": "",
+   "tag": "",
+   "title": "How to reduce waste in your bakery",
+   "about": "From the Crumbline blog: How to reduce waste in your bakery",
+   "words": 80,
+   "canonical": "https://crumbline.example/blog/reduce-bakery-waste",
+   "lines": [
+    "after two weeks look at the log with your team.",
+    "bake fewer products on quiet days.",
+    "bakery waste comes from baking too many products on quiet days.",
+    "give left bread to a food bank at closing, or make breadcrumbs.",
+    "how to reduce waste in your bakery",
+    "less waste means more money in the till at the end of the week.",
+    "start a waste log: what you baked, what you sold and what you threw away, for each product, every day."
+   ]
+  },
+  "/blog/sourdough-schedule": {
+   "url": "https://site.example/blog/sourdough-schedule",
+   "status": 200,
+   "to": "",
+   "header": "",
+   "blocked": false,
+   "unread": "",
+   "tag": "",
+   "title": "A sourdough schedule for a shop that opens at 7",
+   "about": "From the Crumbline blog: A sourdough schedule for a shop that opens at 7",
+   "words": 82,
+   "canonical": "https://crumbline.example/blog/sourdough-schedule",
+   "lines": [
+    "a sourdough schedule for a shop that opens at 7",
+    "fold four times in the first two hours.",
+    "if you open at 7, the last loaf leaves the oven at 6:15 and the first goes in at 4:50.",
+    "mix at 2 in the afternoon the day before.",
+    "one baker can run this alone if the shaping is done before dinner.",
+    "shape at 7 in the evening and leave it in the fridge until the oven is hot."
+   ]
+  }
+ },
+ "date": "2026-12-28T13:30"
+}

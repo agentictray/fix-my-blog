@@ -1,0 +1,13 @@
+STOP. 6 pages compared, 1 new
+
+DON'T PUBLISH THIS, or put it back
+  HIDDEN FROM GOOGLE  /pricing
+      a noindex tag in the page
+  POINTS SOMEWHERE ELSE  /blog/croissant-cost
+      it tells Google the real page is /blog
+  TITLE LOST  /blog/sourdough-schedule
+      "A sourdough schedule for a shop that opens at 7" is now "Blog | Crumbline"
+  A COPY  /for-cafes
+      4 sentences are the same as on /
+
+I read what the server sends, before scripts run. I changed nothing.

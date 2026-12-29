@@ -1,0 +1,18 @@
+{
+  "name": "fix-my-blog",
+  "version": "1.0.1",
+  "description": "Tells you which blog posts to fix, which to delete, and what to write next. Then writes the next one with you and checks every number in it. Nothing goes live without your yes.",
+  "author": {
+    "name": "Traiano",
+    "url": "https://github.com/agentictray"
+  },
+  "homepage": "https://github.com/agentictray/fix-my-blog",
+  "license": "MIT",
+  "keywords": [
+    "ai-agents",
+    "content-marketing",
+    "blog",
+    "seo",
+    "fact-checking"
+  ]
+}

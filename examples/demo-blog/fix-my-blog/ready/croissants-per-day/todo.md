@@ -1,0 +1,4 @@
+- [ ] Lena reads it and presses publish
+- [ ] Photo: the paper log on the counter, one full week visible
+- [ ] Lena: OK to say "who owns it"?
+- [ ] In four weeks: did the plan work in the shop? Add the real number then

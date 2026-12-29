@@ -1,0 +1,52 @@
+{
+ "draft": "fix-my-blog/drafts/croissants-per-day-first-try.md",
+ "title": "How many croissants should a bakery bake per day?",
+ "date": "2026-12-28T13:30:42",
+ "ready": false,
+ "only_asks": false,
+ "numbers_backed": 3,
+ "facts": 4,
+ "asks": [
+  "[ASK: price on the December invoice]"
+ ],
+ "compare": [],
+ "problems": [
+  {
+   "kind": "FILLER",
+   "what": "in today's fast-paced",
+   "where": "In today's fast-paced world, waste is a big problem.",
+   "why": "say what happened instead"
+  },
+  {
+   "kind": "NUMBER",
+   "what": "20%",
+   "where": "Studies show that most bakeries throw away about 20% of what they bake.",
+   "why": "not in facts.md with a source"
+  },
+  {
+   "kind": "WHO SAYS",
+   "what": "Studies show",
+   "where": "Studies show that most bakeries throw away about 20% of what they bake.",
+   "why": "name the source, or cut it"
+  },
+  {
+   "kind": "NUMBER",
+   "what": "35",
+   "where": "On Mondays we sold only 35.",
+   "why": "not in facts.md with a source"
+  },
+  {
+   "kind": "QUOTE",
+   "what": "We were baking for a dream and not for our customers",
+   "where": "\"We were baking for a dream and not for our customers,\" says Lena.",
+   "why": "nobody said it word for word in facts.md"
+  },
+  {
+   "kind": "NUMBER",
+   "what": "81%",
+   "where": "Since we changed the plan, waste is down 81%.",
+   "why": "not in facts.md with a source"
+  }
+ ],
+ "copies": []
+}

@@ -1,0 +1,36 @@
+[
+ {
+  "title": "How many croissants to bake on each day of the week",
+  "question": "how many croissants to bake per day",
+  "seen": "1,130 views, 2 clicks in 3 months",
+  "only_we_have": "28 days of one shop, day by day: baked, sold, thrown away",
+  "proof": "demo-week/croissant-log.csv",
+  "read": [
+   "https://cms.oregon.gov/deq/mm/Documents/CommFood-CaseStudy15.pdf",
+   "https://www.lovefoodhatewaste.nsw.gov.au/sites/default/files/2023-06/Dont-waste-your-dough.pdf",
+   "https://mapal-os.com/resources/articles/why-having-leftover-food-at-the-end-of-the-day-is-bad-for-your-business/"
+  ],
+  "they_say": "Keep a daily log and adjust. We read 3 of the first results. None gives a number for a croissant on any day of the week.",
+  "draft": "ready/croissants-per-day/post.md"
+ },
+ {
+  "title": "Why we run out on Saturday at 11, and what we changed",
+  "question": "asked by two customers this week",
+  "only_we_have": "The hour we sold out on four Saturdays in a row",
+  "proof": "demo-week/croissant-log.csv",
+  "read": [],
+  "they_say": "Not a search. It's an email to customers, not a blog post."
+ },
+ {
+  "title": "What butter costs us in one croissant, this month",
+  "question": "croissant cost per piece",
+  "seen": "1,480 views, 11 clicks in 3 months",
+  "only_we_have": "",
+  "proof": "",
+  "read": [
+   "https://www.bakersauthority.com/blogs/the-beginners-guide-to-baking-1/why-do-croissants-cost-so-much-to-make-the-true-cost-of-lamination",
+   "https://kitchennmbrs.app/en/knowledge-base/anyone-who-sells-food/how-do-i-calculate-the-food-cost-of-a-croissant-when-ingredient-prices-change-weekly"
+  ],
+  "they_say": "Neither has a butter price with a date. But the invoice isn't here yet, so it waits. And /blog/croissant-cost already exists: fix that one, don't write a second."
+ }
+]

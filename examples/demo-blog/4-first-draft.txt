@@ -1,0 +1,34 @@
+NOT READY: How many croissants should a bakery bake per day?
+
+3 numbers with a source in facts.md
+
+FILLER: in today's fast-paced
+    In today's fast-paced world, waste is a big problem.
+    say what happened instead
+
+NUMBER: 20%
+    Studies show that most bakeries throw away about 20% of what they bake.
+    not in facts.md with a source
+
+WHO SAYS: Studies show
+    Studies show that most bakeries throw away about 20% of what they bake.
+    name the source, or cut it
+
+NUMBER: 35
+    On Mondays we sold only 35.
+    not in facts.md with a source
+
+QUOTE: We were baking for a dream and not for our customers
+    "We were baking for a dream and not for our customers," says Lena.
+    nobody said it word for word in facts.md
+
+NUMBER: 81%
+    Since we changed the plan, waste is down 81%.
+    not in facts.md with a source
+
+ASK: [ASK: price on the December invoice]
+    Only the owner knows this one
+
+note: 1 line in facts.md without a (source: ...), which I don't count, like: The butter price went up again.
+
+This only finds numbers, quotes and links without a source. Small ones in words, like three, get through. So does a true number in a false sentence. The Checker and then you still read it.

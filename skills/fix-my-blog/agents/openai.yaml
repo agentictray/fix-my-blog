@@ -1,0 +1,4 @@
+interface:
+  display_name: "fix-my-blog"
+  short_description: "Which posts to fix, delete and write next"
+  default_prompt: "Use $fix-my-blog to sort my old posts and find my next one."

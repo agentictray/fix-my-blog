@@ -1,0 +1,35 @@
+{
+ "compared": [
+  "site-before",
+  "site-after"
+ ],
+ "date": "2026-12-28T13:30",
+ "pages": 6,
+ "stop": [
+  [
+   "/pricing",
+   "HIDDEN FROM GOOGLE",
+   "a noindex tag in the page"
+  ],
+  [
+   "/blog/croissant-cost",
+   "POINTS SOMEWHERE ELSE",
+   "it tells Google the real page is /blog"
+  ],
+  [
+   "/blog/sourdough-schedule",
+   "TITLE LOST",
+   "\"A sourdough schedule for a shop that opens at 7\" is now \"Blog | Crumbline\""
+  ],
+  [
+   "/for-cafes",
+   "A COPY",
+   "4 sentences are the same as on /"
+  ]
+ ],
+ "look": [],
+ "unread": [],
+ "new": [
+  "/for-cafes"
+ ]
+}

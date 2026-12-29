@@ -1,0 +1,12 @@
+1 of 3 drafts got past the script
+
+  READ IT          leeds.md
+  REWRITE OR DROP  hull.md
+                   the same page as york.md with other names in it; 0 different facts with a source, it needs 5; number without a source: 30%
+  REWRITE OR DROP  york.md
+                   the same page as hull.md with other names in it; 0 different facts with a source, it needs 5; number without a source: 30%
+
+A number can be in facts.md and still be wrong on this page. Put each page next to its own line in the facts before anything else.
+
+Start by reading leeds.md out loud. One wrong price in there, and the whole batch waits.
+Nothing was published. Put new pages in a folder of their own, so you can take that one down if it goes wrong.

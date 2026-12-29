@@ -1,0 +1,15 @@
+page,label,why,into,title,clicks,views,clicks16,own,file
+/blog/bakery-inventory-template,KEEP,612 clicks in 3 months,,A free inventory sheet for bakeries,612,9840,3110,100,crumbline-blog/blog/bakery-inventory-template.md
+/blog/sourdough-schedule,KEEP,188 clicks in 3 months,,A sourdough schedule for a shop that opens at 7,188,4410,910,100,crumbline-blog/blog/sourdough-schedule.md
+/blog/vegan-butter-test,KEEP,131 clicks in 3 months,,We baked croissants with 5 vegan butters,131,2870,655,100,crumbline-blog/blog/vegan-butter-test.md
+/blog/allergen-labels,KEEP,74 clicks in 3 months,,Allergen labels for a small bakery,74,1980,402,100,crumbline-blog/blog/allergen-labels.md
+/blog/croissant-cost,FIX,"111 clicks a month before, 14 now",,What does one croissant really cost you?,41,3920,1490,100,crumbline-blog/blog/croissant-cost.md
+/blog/reduce-bakery-waste,FIX,"Shown 2,310 times on Google, 37 clicks",,How to reduce waste in your bakery,37,2310,171,100,crumbline-blog/blog/reduce-bakery-waste.md
+/blog/flour-order-calculator,FIX,"Shown 2,640 times on Google, 9 clicks",,How much flour should you order?,9,2640,52,100,crumbline-blog/blog/flour-order-calculator.md
+/blog/bakery-waste,MERGE,"Same question as /blog/reduce-bakery-waste, which does better",/blog/reduce-bakery-waste,How to cut waste in a bakery,6,880,58,100,crumbline-blog/blog/bakery-waste.md
+/blog/hot-cross-bun-preorders,LOOK,"214 clicks in 16 months, none now. It may be seasonal",,How to take hot cross bun pre-orders,0,0,214,100,crumbline-blog/blog/hot-cross-bun-preorders.md
+/blog/bakery-trends-2024,RETIRE,Not one click from Google in 16 months,,Top 7 bakery trends for 2024,0,18,0,100,crumbline-blog/blog/bakery-trends-2024.md
+/blog/digital-transformation-bakery,RETIRE,Not one click from Google in 16 months,,What is digital transformation for bakeries?,0,4,0,100,crumbline-blog/blog/digital-transformation-bakery.md
+/blog/why-software-matters,RETIRE,Not one click from Google in 16 months,,Why software matters for modern bakeries,0,0,0,100,crumbline-blog/blog/why-software-matters.md
+/blog/oven-loading-order,NEW,34 days old. Look again after day 90,,In which order should you load a deck oven?,3,240,3,100,crumbline-blog/blog/oven-loading-order.md
+/pricing,NOT A POST,"It sells, explains or is there by law. Not judged on clicks",,Pricing,22,610,22,100,crumbline-blog/pricing.md

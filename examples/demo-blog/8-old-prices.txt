@@ -1,0 +1,9 @@
+Looked in 14 pages of crumbline-blog
+
+1 SENTENCE TO READ AGAIN
+
+  /pricing   Price for one shop: $49, then $59, but only from 2027-01-04
+      Crumbline costs $49 a month for one shop.
+
+All of them: fix-my-blog/stale.csv. Nothing was changed.
+I match words and numbers. A page can say the old thing another way, so the Keeper reads the pages about these topics too.

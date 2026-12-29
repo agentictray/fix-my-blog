@@ -1,0 +1,27 @@
+9 of your 13 posts got a click from Google in the last 3 months
+
+KEEP  4
+FIX  3
+    /blog/croissant-cost
+        111 clicks a month before, 14 now
+    /blog/reduce-bakery-waste
+        Shown 2,310 times on Google, 37 clicks
+    /blog/flour-order-calculator
+        Shown 2,640 times on Google, 9 clicks
+MERGE  1
+    /blog/bakery-waste
+        Same question as /blog/reduce-bakery-waste, which does better
+LOOK  1
+    /blog/hot-cross-bun-preorders
+        214 clicks in 16 months, none now. It may be seasonal
+RETIRE  3
+    /blog/bakery-trends-2024
+        Not one click from Google in 16 months
+    /blog/digital-transformation-bakery
+        Not one click from Google in 16 months
+    /blog/why-software-matters
+        Not one click from Google in 16 months
+NEW  1
+NOT A POST  1
+
+All of them: fix-my-blog/sorted.csv. Nothing on your site was touched.

@@ -1,0 +1,14 @@
+{
+  "name": "fix-my-blog",
+  "owner": {
+    "name": "Traiano",
+    "url": "https://github.com/agentictray"
+  },
+  "plugins": [
+    {
+      "name": "fix-my-blog",
+      "source": "./",
+      "description": "Tells you which blog posts to fix, which to delete, and what to write next."
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+PASSED THE SCRIPT: How many croissants to bake on each day of the week
+
+26 numbers with a source in facts.md
+
+note: 1 line in facts.md without a (source: ...), which I don't count, like: The butter price went up again.
+
+This only finds numbers, quotes and links without a source. Small ones in words, like three, get through. So does a true number in a false sentence. The Checker and then you still read it.

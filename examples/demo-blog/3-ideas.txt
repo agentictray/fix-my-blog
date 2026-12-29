@@ -1,0 +1,2 @@
+usage: fix_my_blog.py ideas [-h] [--views VIEWS] now
+fix_my_blog.py ideas: error: the following arguments are required: now

@@ -1,0 +1,157 @@
+{
+ "where": "crumbline-blog",
+ "date": "2026-12-28",
+ "posts": [
+  {
+   "page": "/pricing",
+   "file": "crumbline-blog/pricing.md",
+   "title": "Pricing",
+   "date": "",
+   "text": "Crumbline costs $49 a month for one shop. No setup fee. Cancel any time from the settings page.\n",
+   "words": 18,
+   "own": 100,
+   "old": []
+  },
+  {
+   "page": "/blog/allergen-labels",
+   "file": "crumbline-blog/blog/allergen-labels.md",
+   "title": "Allergen labels for a small bakery",
+   "date": "2025-07-08",
+   "text": "Keep one list with every ingredient on one side and the allergens on the other. When a supplier changes, change the list first and the label after.\nPrint the label from the list. Never type an allergen by hand at six in the morning.\nCheck the rules in your own country, because the names that must be in bold are not the same everywhere.\n",
+   "words": 64,
+   "own": 100,
+   "old": []
+  },
+  {
+   "page": "/blog/bakery-inventory-template",
+   "file": "crumbline-blog/blog/bakery-inventory-template.md",
+   "title": "A free inventory sheet for bakeries",
+   "date": "2025-05-20",
+   "text": "This is the sheet we used before we built Crumbline. It has one line per ingredient: what you have, what you used, what you order on Monday.\nDownload it, delete our example lines and count your own shelves once a week. It takes about twenty minutes with two people, one counting and one typing.\nFlour is counted in open bags and closed bags. Butter is counted in blocks. Eggs are counted in trays, because nobody counts single eggs at five in the morning.\n",
+   "words": 83,
+   "own": 100,
+   "old": []
+  },
+  {
+   "page": "/blog/bakery-trends-2024",
+   "file": "crumbline-blog/blog/bakery-trends-2024.md",
+   "title": "Top 7 bakery trends for 2024",
+   "date": "2024-01-09",
+   "text": "In today's fast-paced world, the bakery industry is an ever-changing landscape. Whether you're a small shop or a large chain, it is important to note the trends that will elevate your business.\nThe best bakery trends for 2024 include healthy options, sustainability, technology, personalization, local products, premium quality and social media.\nIn conclusion, bakeries that embrace change will unlock the potential of their business.\n",
+   "words": 64,
+   "own": 100,
+   "old": [
+    "The best bakery trends for 2024 include healthy options, sustainability, technology, personalization, local products, premium quality and social media."
+   ]
+  },
+  {
+   "page": "/blog/bakery-waste",
+   "file": "crumbline-blog/blog/bakery-waste.md",
+   "title": "How to cut waste in a bakery",
+   "date": "2025-02-04",
+   "text": "Waste in a bakery starts with the bake plan. Write down what you baked, what you sold and what you threw away, every day, for each product.\nAfter two weeks you can see which products you bake too many of. Bake fewer of those on the quiet days. Bread that is left at closing can go to a food bank or become breadcrumbs.\nLook at your waste log with the whole team on Monday.\n",
+   "words": 74,
+   "own": 100,
+   "old": []
+  },
+  {
+   "page": "/blog/croissant-cost",
+   "file": "crumbline-blog/blog/croissant-cost.md",
+   "title": "What does one croissant really cost you?",
+   "date": "2025-03-12",
+   "text": "Most bakery owners know what they charge for a croissant. Few know what it costs. We weighed everything that went into 480 croissants in our test kitchen.\nButter was the biggest line, then the hour and a half of folding. The offcuts matter too: every sheet leaves a strip you can't sell as a croissant.\nThe sum\nAdd flour, butter, milk, sugar, yeast and salt. Add the minutes of the person who folds. Then divide by the croissants you sold, not by the ones you baked.\nPrices change\nOur butter prices are from January 2025. Put in your own invoice before you copy the sum.\n",
+   "words": 105,
+   "own": 100,
+   "old": [
+    "Our butter prices are from January 2025."
+   ]
+  },
+  {
+   "page": "/blog/digital-transformation-bakery",
+   "file": "crumbline-blog/blog/digital-transformation-bakery.md",
+   "title": "What is digital transformation for bakeries?",
+   "date": "2024-03-18",
+   "text": "Digital transformation is the integration of digital technology into all areas of a business. For bakeries it can be a game-changer that takes operations to the next level.\nStudies show that businesses that adopt digital tools are more efficient. From ordering to accounting, seamless solutions help owners focus on what matters most.\nLook no further than your own shop to begin the journey.\n",
+   "words": 63,
+   "own": 100,
+   "old": []
+  },
+  {
+   "page": "/blog/flour-order-calculator",
+   "file": "crumbline-blog/blog/flour-order-calculator.md",
+   "title": "How much flour should you order?",
+   "date": "2025-04-15",
+   "text": "Take the loaves you bake in a week, multiply by the flour in one loaf, and add a day and a half for the week the truck is late.\nFor rolls and pastry do the same sum on its own line. Strong flour and plain flour never share a line, because you will run out of one and have too much of the other.\nStore it off the floor and use the oldest bag first.\n",
+   "words": 75,
+   "own": 100,
+   "old": []
+  },
+  {
+   "page": "/blog/hot-cross-bun-preorders",
+   "file": "crumbline-blog/blog/hot-cross-bun-preorders.md",
+   "title": "How to take hot cross bun pre-orders",
+   "date": "2025-02-20",
+   "text": "Easter orders arrive in one week. Open the list twelve days before Good Friday and close it on the Tuesday, so you can still buy fruit and spice on the Wednesday.\nTake the money when people order. A bun that is paid for gets picked up.\nWrite the pick-up hour on the box and not on the bag, because bags get stacked.\n",
+   "words": 62,
+   "own": 100,
+   "old": []
+  },
+  {
+   "page": "/blog/oven-loading-order",
+   "file": "crumbline-blog/blog/oven-loading-order.md",
+   "title": "In which order should you load a deck oven?",
+   "date": "2026-11-24",
+   "text": "Bread goes first because it needs the heat of a full oven. Rolls follow, then pastry, then cakes, which are happy with what is left.\nLeave the door shut for the first ten minutes. Every look costs you heat you paid for.\nWrite the order on a card and tape it at eye height.\n",
+   "words": 54,
+   "own": 100,
+   "old": []
+  },
+  {
+   "page": "/blog/reduce-bakery-waste",
+   "file": "crumbline-blog/blog/reduce-bakery-waste.md",
+   "title": "How to reduce waste in your bakery",
+   "date": "2025-09-02",
+   "text": "Bakery waste comes from baking too many products on quiet days. Start a waste log: what you baked, what you sold and what you threw away, for each product, every day.\nAfter two weeks look at the log with your team. Bake fewer products on quiet days. Give left bread to a food bank at closing, or make breadcrumbs.\nLess waste means more money in the till at the end of the week.\n",
+   "words": 73,
+   "own": 100,
+   "old": []
+  },
+  {
+   "page": "/blog/sourdough-schedule",
+   "file": "crumbline-blog/blog/sourdough-schedule.md",
+   "title": "A sourdough schedule for a shop that opens at 7",
+   "date": "2025-06-10",
+   "text": "Work back from the door. If you open at 7, the last loaf leaves the oven at 6:15 and the first goes in at 4:50.\nMix at 2 in the afternoon the day before. Fold four times in the first two hours. Shape at 7 in the evening and leave it in the fridge until the oven is hot.\nOne baker can run this alone if the shaping is done before dinner.\n",
+   "words": 72,
+   "own": 100,
+   "old": []
+  },
+  {
+   "page": "/blog/vegan-butter-test",
+   "file": "crumbline-blog/blog/vegan-butter-test.md",
+   "title": "We baked croissants with 5 vegan butters",
+   "date": "2025-10-14",
+   "text": "We used the same dough, the same oven and the same folds. Only the butter changed. Two of the five leaked on the second fold and never came back.\nThe best one cost more than dairy butter and held its layers. The cheapest tasted fine in a roll and was hopeless in a croissant.\nKeep the block two degrees colder than you would with dairy butter.\n",
+   "words": 66,
+   "own": 100,
+   "old": []
+  },
+  {
+   "page": "/blog/why-software-matters",
+   "file": "crumbline-blog/blog/why-software-matters.md",
+   "title": "Why software matters for modern bakeries",
+   "date": "2024-05-02",
+   "text": "Modern customers expect modern experiences. Software helps a modern business deliver value at every touchpoint and stay ahead of the competition.\nThe right solution can streamline processes, empower teams and drive growth. That is why more owners than ever are investing in innovation.\nAre you ready to take the first step towards the future of baking?\n",
+   "words": 56,
+   "own": 100,
+   "old": []
+  }
+ ],
+ "twins": [
+  [
+   0.56,
+   "/blog/bakery-waste",
+   "/blog/reduce-bakery-waste"
+  ]
+ ]
+}
